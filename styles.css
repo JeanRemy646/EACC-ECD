@@ -1505,3 +1505,423 @@ footer.f .quote {
     justify-content: center;
   }
 }
+.announcement-head {
+  position: relative;
+  overflow: hidden;
+  padding: 92px 0 82px;
+}
+.announcement-head .wrap {
+  position: relative;
+  z-index: 1;
+}
+.announcement-head h1 {
+  max-width: 780px;
+}
+.announcement-head p {
+  max-width: 620px;
+  margin: 14px 0 26px;
+  color: #f3dfe9;
+  font-size: 1.12rem;
+}
+.announcement-head .btn {
+  padding: 12px 22px;
+}
+.notice-strip {
+  background: var(--card);
+  border-bottom: 1px solid var(--line);
+  box-shadow: 0 8px 22px -22px #2c0822;
+}
+.notice-strip-inner {
+  min-height: 70px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.notice-live {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--hd);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.notice-live i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #d94a4a;
+  box-shadow: 0 0 0 5px rgba(217, 74, 74, 0.12);
+}
+.notice-marquee {
+  min-width: 0;
+  flex: 1;
+  overflow: hidden;
+  mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
+}
+.notice-track {
+  width: max-content;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  animation: notice-scroll 30s linear infinite;
+}
+.notice-track > span {
+  color: var(--mut);
+  white-space: nowrap;
+}
+.notice-track b {
+  margin-right: 7px;
+  color: var(--hd);
+}
+.notice-strip:hover .notice-track,
+.notice-strip:focus-within .notice-track,
+.notice-strip.is-paused .notice-track {
+  animation-play-state: paused;
+}
+.ticker-toggle {
+  flex: 0 0 auto;
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  color: var(--hd);
+  background: var(--bg);
+  cursor: pointer;
+}
+.announcement-section {
+  padding: 76px 0 88px;
+}
+.announcement-intro {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+.announcement-intro h2 {
+  margin: 0;
+}
+.announcement-intro p {
+  margin: 8px 0 0;
+  color: var(--mut);
+}
+.announcement-contact {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 13px 18px;
+  color: var(--hd);
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  text-decoration: none;
+  box-shadow: var(--sh);
+}
+.announcement-contact > span:first-child {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  color: #4a0d38;
+  background: var(--gold2);
+  font-size: 1.25rem;
+}
+.announcement-contact small,
+.announcement-contact b {
+  display: block;
+}
+.announcement-contact small {
+  color: var(--mut);
+  line-height: 1.35;
+}
+.announcement-contact b {
+  margin-top: 3px;
+}
+.announcement-section .tbar {
+  align-items: center;
+  gap: 18px;
+  margin: 0 0 24px;
+}
+.announcement-section .flt {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.announcement-section .flt button {
+  padding: 9px 16px;
+  font-size: 0.9rem;
+}
+.announcement-search {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: min(100%, 280px);
+  padding: 0 14px;
+  color: var(--mut);
+  background: var(--inp);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+}
+.announcement-search > span {
+  font-size: 1.4rem;
+  transform: rotate(-20deg);
+}
+.announcement-search input {
+  width: 100%;
+  min-height: 46px;
+  padding: 8px 0;
+  color: var(--ink);
+  background: transparent;
+  border: 0;
+  outline: 0;
+}
+.announcement-search:focus-within {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+}
+.alist {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+.an {
+  position: relative;
+  overflow: hidden;
+  grid-template-columns: 76px minmax(0, 1fr);
+  gap: 20px;
+  padding: 24px;
+  box-shadow: 0 14px 36px -30px rgba(44, 8, 34, 0.7);
+  transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+}
+.an::after {
+  position: absolute;
+  content: "";
+  width: 120px;
+  height: 120px;
+  right: -72px;
+  top: -72px;
+  border-radius: 50%;
+  background: rgba(242, 163, 58, 0.12);
+  transition: transform 0.35s;
+}
+.an:hover {
+  transform: translateY(-4px);
+  border-color: rgba(242, 163, 58, 0.8);
+  box-shadow: var(--sh);
+}
+.an:hover::after {
+  transform: scale(1.35);
+}
+.an .ad {
+  width: 76px;
+  min-height: 76px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  align-self: start;
+  border-radius: 20px;
+  background: linear-gradient(145deg, var(--brand), var(--brand2));
+  box-shadow: 0 10px 24px -16px var(--brand);
+}
+.an .ad b {
+  font-size: 1.45rem;
+}
+.an .ad > span {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+.an-content {
+  position: relative;
+  z-index: 1;
+}
+.an .chip {
+  margin: 0 0 10px;
+  letter-spacing: 0.07em;
+}
+.an h3 {
+  margin: 0 0 8px;
+  color: var(--hd);
+  font-size: 1.3rem;
+  line-height: 1.35;
+}
+.an p {
+  margin: 0 0 13px;
+  line-height: 1.65;
+}
+.an small {
+  display: block;
+  min-height: 20px;
+  font-size: 0.79rem;
+}
+.standing::before {
+  content: "\2022";
+  margin-right: 7px;
+  color: var(--grn);
+  font-size: 1.1rem;
+}
+.an-open {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 15px;
+  padding: 0;
+  border: 0;
+  color: var(--hd);
+  background: transparent;
+  font: 700 0.92rem system-ui;
+  cursor: pointer;
+}
+.an-open span:last-child {
+  transition: transform 0.2s;
+}
+.an-open:hover span:last-child {
+  transform: translateX(4px);
+}
+.ann-empty {
+  grid-column: 1 / -1;
+  padding: 30px;
+  color: var(--mut);
+  text-align: center;
+  background: var(--card);
+  border: 1px dashed var(--line);
+  border-radius: var(--r);
+}
+.announcement-dialog {
+  width: min(560px, calc(100% - 32px));
+  padding: 30px;
+  color: var(--ink);
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  box-shadow: 0 30px 90px #0005;
+}
+.announcement-dialog::backdrop {
+  background: rgba(20, 4, 15, 0.72);
+  backdrop-filter: blur(4px);
+}
+.dialog-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+.dialog-mark {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 15px;
+  color: #4a0d38;
+  background: var(--gold2);
+  font-size: 1.5rem;
+}
+.dialog-close {
+  width: 40px;
+  height: 40px;
+  color: var(--mut);
+  background: var(--bg2);
+  border: 0;
+  border-radius: 50%;
+  font-size: 1.6rem;
+  cursor: pointer;
+}
+.announcement-dialog > .chip {
+  margin-bottom: 10px;
+}
+.announcement-dialog h2 {
+  margin: 0 0 10px;
+  font-size: 1.8rem;
+}
+.announcement-dialog p {
+  margin: 0;
+  color: var(--mut);
+}
+.dialog-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 26px;
+}
+.dialog-actions .btn {
+  padding: 11px 20px;
+  border: 0;
+  font: 700 0.95rem system-ui;
+  text-decoration: none;
+  cursor: pointer;
+}
+.dialog-dismiss {
+  color: var(--hd);
+  background: var(--bg2);
+}
+@keyframes notice-scroll {
+  to {
+    transform: translateX(-50%);
+  }
+}
+@media (max-width: 760px) {
+  .announcement-intro {
+    align-items: start;
+    flex-direction: column;
+  }
+  .announcement-section {
+    padding: 56px 0 68px;
+  }
+  .alist {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 600px) {
+  .announcement-head {
+    padding: 66px 0 58px;
+  }
+  .notice-strip-inner {
+    gap: 12px;
+    min-height: 62px;
+  }
+  .notice-live {
+    gap: 7px;
+    font-size: 0.65rem;
+    letter-spacing: 0.07em;
+  }
+  .announcement-section .flt {
+    width: 100%;
+  }
+  .announcement-section .flt button {
+    padding: 8px 12px;
+    font-size: 0.82rem;
+  }
+  .announcement-search {
+    width: 100%;
+  }
+  .an {
+    grid-template-columns: 58px minmax(0, 1fr);
+    gap: 14px;
+    padding: 18px;
+  }
+  .an .ad {
+    width: 58px;
+    min-height: 58px;
+    border-radius: 16px;
+  }
+  .announcement-dialog {
+    padding: 22px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .notice-track {
+    animation: none;
+    transform: none;
+  }
+  .an,
+  .an::after,
+  .an-open span:last-child {
+    transition: none;
+  }
+}
