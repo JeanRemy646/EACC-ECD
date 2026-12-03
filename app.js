@@ -85,6 +85,7 @@
       $("meta[name=description]")[0].dataset[L];
     upd();
     if (window.renderA) renderA();
+    if (window.syncAnnouncementUI) syncAnnouncementUI();
     $(".lang button").forEach((b) =>
       b.setAttribute("aria-pressed", b.dataset.l === L),
     );
@@ -434,6 +435,7 @@
         const title = $(`.locale-${L}`, $("h3", card)[0])[0].textContent;
         const body = $(`.locale-${L}`, $("p", card)[0])[0].textContent;
         const matches =
+          (!al || !card.dataset.placeholder) &&
           (!al || cat === "all" || card.dataset.cat === cat) &&
           (!al || (title + " " + body).toLowerCase().includes(q));
         card.hidden = !matches;
@@ -472,6 +474,64 @@
       };
     }
     renderA();
+  }
+  const ticker = $("#tickerToggle")[0],
+    noticeStrip = $(".notice-strip")[0],
+    announcementDialog = $("#announcementDialog")[0];
+  if (ticker && noticeStrip && announcementDialog) {
+    const dialogCategory = $("#dialogCategory")[0],
+      dialogTitle = $("#dialogTitle")[0],
+      dialogBody = $("#dialogBody")[0],
+      closeDialog = $(".dialog-close", announcementDialog)[0],
+      dismissDialog = $(".dialog-dismiss", announcementDialog)[0];
+    let tickerPaused = matchMedia("(prefers-reduced-motion: reduce)").matches,
+      activeCard = null;
+    const syncDialog = () => {
+      if (!activeCard) return;
+      dialogCategory.textContent =
+        $(`.locale-${L}`, $(".chip:not(.ph2)", activeCard)[0])[0].textContent;
+      dialogTitle.textContent =
+        $(`.locale-${L}`, $("h3", activeCard)[0])[0].textContent;
+      dialogBody.textContent =
+        $(`.locale-${L}`, $("p", activeCard)[0])[0].textContent;
+    };
+    window.syncAnnouncementUI = () => {
+      const label =
+        L === "fr"
+          ? tickerPaused
+            ? "Relancer le défilement"
+            : "Mettre en pause le défilement"
+          : tickerPaused
+            ? "Resume scrolling"
+            : "Pause scrolling";
+      ticker.setAttribute("aria-label", label);
+      ticker.setAttribute("aria-pressed", tickerPaused);
+      ticker.querySelector("[aria-hidden=true]").textContent = tickerPaused
+        ? "▶"
+        : "Ⅱ";
+      noticeStrip.classList.toggle("is-paused", tickerPaused);
+      syncDialog();
+    };
+    ticker.onclick = () => {
+      tickerPaused = !tickerPaused;
+      syncAnnouncementUI();
+    };
+    closeDialog.onclick = () => announcementDialog.close();
+    dismissDialog.onclick = () => announcementDialog.close();
+    announcementDialog.onclick = (event) => {
+      if (event.target === announcementDialog) announcementDialog.close();
+    };
+    $(".an-open", $("#ann")[0]).forEach((button) => {
+      button.onclick = () => {
+        activeCard = button.closest(".an");
+        syncDialog();
+        announcementDialog.showModal();
+      };
+    });
+    announcementDialog.addEventListener("close", () => {
+      activeCard = null;
+    });
+    syncAnnouncementUI();
   }
   // flip cards
   $(".fc").forEach((c) => {
