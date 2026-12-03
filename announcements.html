@@ -24,7 +24,7 @@
   <body data-page="announcements">
     <a class="skip" href="#main"><span class="locale-text locale-fr">Aller au contenu</span><span class="locale-text locale-en">Skip to content</span></a>
     <div class="top"><div class="wrap"><span><span class="locale-text locale-fr">Masaka, Kicukiro, Rwanda</span><span class="locale-text locale-en">Masaka, Kicukiro, Rwanda</span></span><a href="tel:+250788610220">&#128222; +250 788610220</a></div></div>
-    <header class="nav"><div class="wrap"><a class="logo" href="index.html">    <img class="badge" src="logo.png" alt="" aria-hidden="true"><span>EACC<small><span class="locale-text locale-fr">Centre d'excellence en développement de l'enfant</span><span class="locale-text locale-en">Center of Excellence<br>in Child Development</span></small></span></a>
+    <header class="nav"><div class="wrap"><a class="logo" href="index.html">    <img class="badge" src="images/logo.png" alt="" aria-hidden="true"><span>EACC<small><span class="locale-text locale-fr">Centre d'excellence en développement de l'enfant</span><span class="locale-text locale-en">Center of Excellence<br>in Child Development</span></small></span></a>
       <button id="menu" aria-expanded="false" aria-controls="nav" aria-label="Menu">&#9776;</button>
       <nav id="nav" aria-label="Main">
           <a class="l" href="index.html"><span class="locale-text locale-fr">Accueil</span><span class="locale-text locale-en">Home</span></a>
@@ -36,49 +36,77 @@
         <button id="theme" type="button" data-label-fr="Mode clair" data-label-en="Light mode"></button><div class="lang" role="group" aria-label="Language / Langue"><button data-l="fr" lang="fr">FR</button><button data-l="en" lang="en">EN</button></div>
       </nav></div></header>
     <main id="main">
-      <div class="phead">
+      <div class="phead announcement-head">
         <div class="wrap">
-          <span class="eye"><span class="locale-text locale-fr">EACC – Centre d'excellence en développement de l'enfant</span><span class="locale-text locale-en">EACC-Center of Excellence in Child Development</span></span>
-          <h1><span class="locale-text locale-fr">Annonces</span><span class="locale-text locale-en">Announcements</span></h1>
+          <span class="eye"><span class="locale-text locale-fr">Le tableau d'information EACC</span><span class="locale-text locale-en">The EACC noticeboard</span></span>
+          <h1><span class="locale-text locale-fr">Les nouvelles de la communauté</span><span class="locale-text locale-en">News from our community</span></h1>
+          <p><span class="locale-text locale-fr">Informations utiles, activités et nouvelles de notre centre à Masaka.</span><span class="locale-text locale-en">Helpful information, activities and updates from our center in Masaka.</span></p>
+          <a class="btn w" href="#ann"><span class="locale-text locale-fr">Explorer les annonces</span><span class="locale-text locale-en">Explore announcements</span><span aria-hidden="true"> &#8595;</span></a>
         </div>
       </div>
-      <section>
+      <section class="notice-strip" aria-label="Announcement highlights">
+        <div class="wrap notice-strip-inner">
+          <span class="notice-live"><i aria-hidden="true"></i><span class="locale-text locale-fr">À la une</span><span class="locale-text locale-en">In focus</span></span>
+          <div class="notice-marquee" aria-label="Announcement highlights">
+            <div class="notice-track">
+              <span><b><span class="locale-text locale-fr">Crèche</span><span class="locale-text locale-en">Daycare</span></b> <span class="locale-text locale-fr">Accueil dès 7 mois</span><span class="locale-text locale-en">Welcoming children from 7 months</span></span>
+              <span aria-hidden="true"><b><span class="locale-text locale-fr">Colonies</span><span class="locale-text locale-en">Holiday camps</span></b> <span class="locale-text locale-fr">Apprendre et s'épanouir pendant les vacances</span><span class="locale-text locale-en">Learning and growing during school breaks</span></span>
+              <span aria-hidden="true"><b><span class="locale-text locale-fr">Sports</span><span class="locale-text locale-en">Sports</span></b> <span class="locale-text locale-fr">Le basket-ball à l'honneur</span><span class="locale-text locale-en">Basketball in the spotlight</span></span>
+              <span aria-hidden="true"><b><span class="locale-text locale-fr">Crèche</span><span class="locale-text locale-en">Daycare</span></b> <span class="locale-text locale-fr">Accueil dès 7 mois</span><span class="locale-text locale-en">Welcoming children from 7 months</span></span>
+              <span aria-hidden="true"><b><span class="locale-text locale-fr">Colonies</span><span class="locale-text locale-en">Holiday camps</span></b> <span class="locale-text locale-fr">Apprendre et s'épanouir pendant les vacances</span><span class="locale-text locale-en">Learning and growing during school breaks</span></span>
+              <span aria-hidden="true"><b><span class="locale-text locale-fr">Sports</span><span class="locale-text locale-en">Sports</span></b> <span class="locale-text locale-fr">Le basket-ball à l'honneur</span><span class="locale-text locale-en">Basketball in the spotlight</span></span>
+            </div>
+          </div>
+          <button class="ticker-toggle" id="tickerToggle" type="button" aria-label="Mettre en pause le défilement" aria-pressed="false"><span aria-hidden="true">&#10074;&#10074;</span></button>
+        </div>
+      </section>
+      <section class="announcement-section">
         <div class="wrap">
+          <div class="announcement-intro">
+            <div><span class="eye"><span class="locale-text locale-fr">Restez informé</span><span class="locale-text locale-en">Stay informed</span></span>
+              <h2><span class="locale-text locale-fr">Toutes les annonces</span><span class="locale-text locale-en">All announcements</span></h2>
+              <p><span class="locale-text locale-fr">Parcourez les informations du centre ou recherchez un sujet.</span><span class="locale-text locale-en">Browse center information or search for a topic.</span></p>
+            </div>
+            <a class="announcement-contact" href="tel:+250788610220"><span aria-hidden="true">&#9742;</span><span><small><span class="locale-text locale-fr">Une question ? Appelez-nous</span><span class="locale-text locale-en">Have a question? Call us</span></small><b>+250 788 610 220</b></span></a>
+          </div>
           <div class="tbar">
-            <div class="flt" role="group">
-              <button
-                data-c="all"
-                aria-pressed="true"
-               
-              ><span class="locale-text locale-fr">Tout</span><span class="locale-text locale-en">All</span></button>
-              <button data-c="enroll" aria-pressed="false"><span class="locale-text locale-fr">Demande d'inscription</span><span class="locale-text locale-en">Enrollment inquiry</span></button>
-              <button data-c="camps" aria-pressed="false"><span class="locale-text locale-fr">Colonies de vacances</span><span class="locale-text locale-en">Holiday Camps</span></button>
+            <div class="flt" role="group" aria-label="Filter announcements" data-label-fr="Filtrer les annonces" data-label-en="Filter announcements">
+              <button data-c="all" aria-pressed="true"><span class="locale-text locale-fr">Tout</span><span class="locale-text locale-en">All</span></button>
+              <button data-c="enroll" aria-pressed="false"><span class="locale-text locale-fr">Inscription</span><span class="locale-text locale-en">Enrollment</span></button>
+              <button data-c="camps" aria-pressed="false"><span class="locale-text locale-fr">Colonies de vacances</span><span class="locale-text locale-en">Holiday camps</span></button>
               <button data-c="sport" aria-pressed="false"><span class="locale-text locale-fr">Sports</span><span class="locale-text locale-en">Sports</span></button>
               <button data-c="news" aria-pressed="false"><span class="locale-text locale-fr">Actualités</span><span class="locale-text locale-en">News</span></button>
             </div>
-            <input id="asr" type="search" aria-label="Search announcements" data-label-fr="Rechercher une annonce" data-label-en="Search announcements" data-placeholder-fr="Rechercher une annonce" data-placeholder-en="Search announcements" />
+            <label class="announcement-search"><span aria-hidden="true">&#9906;</span><input id="asr" type="search" aria-label="Search announcements" data-label-fr="Rechercher une annonce" data-label-en="Search announcements" data-placeholder-fr="Rechercher une annonce" data-placeholder-en="Search announcements" /></label>
           </div>
           <div id="ann" class="alist" aria-live="polite">
-<article class="an rv in" data-cat="enroll" data-date="">
-  <div class="ad"><b>&#9733;</b><span></span></div>
-  <div><span class="chip"><span class="locale-text locale-fr">Demande d'inscription</span><span class="locale-text locale-en">Enrollment inquiry</span></span><span class="chip ph2" hidden><span class="locale-text locale-fr">Exemple à remplacer</span><span class="locale-text locale-en">Placeholder – replace</span></span><h3><span class="locale-text locale-fr">Crèche : accueil dès 7 mois</span><span class="locale-text locale-en">Daycare: welcoming children from 7 months</span></h3><p><span class="locale-text locale-fr">La crèche accueille les enfants à partir de 7 mois et au-delà. Contactez-nous au +250 788610220 pour toute demande d'inscription.</span><span class="locale-text locale-en">The daycare welcomes children from 7 months and above. Call us on +250 788610220 for any enrollment inquiry.</span></p><small><span class="standing"><span class="locale-text locale-fr">Information permanente</span><span class="locale-text locale-en">Standing information</span></span><time hidden></time></small></div>
-</article>
-<article class="an rv in" data-cat="camps" data-date="">
-  <div class="ad"><b>&#9733;</b><span></span></div>
-  <div><span class="chip"><span class="locale-text locale-fr">Colonies de vacances</span><span class="locale-text locale-en">Holiday Camps</span></span><span class="chip ph2" hidden><span class="locale-text locale-fr">Exemple à remplacer</span><span class="locale-text locale-en">Placeholder – replace</span></span><h3><span class="locale-text locale-fr">Colonies de vacances</span><span class="locale-text locale-en">Holiday camps</span></h3><p><span class="locale-text locale-fr">Organisées pendant les grandes vacances pour occuper les enfants de manière éducative et ludique, tout en développant leurs talents.</span><span class="locale-text locale-en">Organized during the long school breaks to keep children engaged in an educational and fun way, while developing their talents.</span></p><small><span class="standing"><span class="locale-text locale-fr">Information permanente</span><span class="locale-text locale-en">Standing information</span></span><time hidden></time></small></div>
-</article>
-<article class="an rv in" data-cat="sport" data-date="">
-  <div class="ad"><b>&#9733;</b><span></span></div>
-  <div><span class="chip"><span class="locale-text locale-fr">Sports</span><span class="locale-text locale-en">Sports</span></span><span class="chip ph2" hidden><span class="locale-text locale-fr">Exemple à remplacer</span><span class="locale-text locale-en">Placeholder – replace</span></span><h3><span class="locale-text locale-fr">Sport : le basket-ball à l'honneur</span><span class="locale-text locale-en">Sports: basketball in the spotlight</span></h3><p><span class="locale-text locale-fr">Mise en valeur des talents des enfants, notamment en basket-ball.</span><span class="locale-text locale-en">Nurturing children's talents, especially in basketball.</span></p><small><span class="standing"><span class="locale-text locale-fr">Information permanente</span><span class="locale-text locale-en">Standing information</span></span><time hidden></time></small></div>
-</article>
-<article class="an rv in" data-cat="news" data-date="" data-placeholder="true">
-  <div class="ad"><b>&#9733;</b><span></span></div>
-  <div><span class="chip"><span class="locale-text locale-fr">Actualités</span><span class="locale-text locale-en">News</span></span><span class="chip ph2"><span class="locale-text locale-fr">Exemple à remplacer</span><span class="locale-text locale-en">Placeholder – replace</span></span><h3><span class="locale-text locale-fr">[Titre de votre annonce]</span><span class="locale-text locale-en">[Your announcement title]</span></h3><p><span class="locale-text locale-fr">[Remplacez cet exemple : ajoutez la date, les détails et le public concerné.]</span><span class="locale-text locale-en">[Replace this example: add the date, details and who it concerns.]</span></p><small><span class="standing"><span class="locale-text locale-fr">Information permanente</span><span class="locale-text locale-en">Standing information</span></span><time hidden></time></small></div>
-</article>
-<p class="ann-empty" hidden><span class="locale-text locale-fr">Aucune annonce trouvée.</span><span class="locale-text locale-en">No announcements found.</span></p>
-</div>
+            <article class="an rv in" data-cat="enroll" data-date="">
+              <div class="ad"><b aria-hidden="true">&#9829;</b><span><span class="locale-text locale-fr">EACC</span><span class="locale-text locale-en">EACC</span></span></div>
+              <div class="an-content"><span class="chip"><span class="locale-text locale-fr">Demande d'inscription</span><span class="locale-text locale-en">Enrollment inquiry</span></span><h3><span class="locale-text locale-fr">Crèche : accueil dès 7 mois</span><span class="locale-text locale-en">Daycare: welcoming children from 7 months</span></h3><p><span class="locale-text locale-fr">La crèche accueille les enfants à partir de 7 mois et au-delà. Contactez-nous au +250 788610220 pour toute demande d'inscription.</span><span class="locale-text locale-en">The daycare welcomes children from 7 months and above. Call us on +250 788610220 for any enrollment inquiry.</span></p><small><span class="standing"><span class="locale-text locale-fr">Information permanente</span><span class="locale-text locale-en">Standing information</span></span></small><button class="an-open" type="button"><span class="locale-text locale-fr">Lire les détails</span><span class="locale-text locale-en">Read details</span><span aria-hidden="true">&#8594;</span></button></div>
+            </article>
+            <article class="an rv in" data-cat="camps" data-date="">
+              <div class="ad"><b aria-hidden="true">&#10022;</b><span><span class="locale-text locale-fr">EACC</span><span class="locale-text locale-en">EACC</span></span></div>
+              <div class="an-content"><span class="chip"><span class="locale-text locale-fr">Colonies de vacances</span><span class="locale-text locale-en">Holiday Camps</span></span><h3><span class="locale-text locale-fr">Des vacances pour apprendre et s'épanouir</span><span class="locale-text locale-en">Holiday camps for learning and growth</span></h3><p><span class="locale-text locale-fr">Organisées pendant les grandes vacances pour occuper les enfants de manière éducative et ludique, tout en développant leurs talents.</span><span class="locale-text locale-en">Organized during the long school breaks to keep children engaged in an educational and fun way, while developing their talents.</span></p><small><span class="standing"><span class="locale-text locale-fr">Information permanente</span><span class="locale-text locale-en">Standing information</span></span></small><button class="an-open" type="button"><span class="locale-text locale-fr">Lire les détails</span><span class="locale-text locale-en">Read details</span><span aria-hidden="true">&#8594;</span></button></div>
+            </article>
+            <article class="an rv in" data-cat="sport" data-date="">
+              <div class="ad"><b aria-hidden="true">&#9917;</b><span><span class="locale-text locale-fr">EACC</span><span class="locale-text locale-en">EACC</span></span></div>
+              <div class="an-content"><span class="chip"><span class="locale-text locale-fr">Sports</span><span class="locale-text locale-en">Sports</span></span><h3><span class="locale-text locale-fr">Le sport : le basket-ball à l'honneur</span><span class="locale-text locale-en">Sports: basketball in the spotlight</span></h3><p><span class="locale-text locale-fr">Mise en valeur des talents des enfants, notamment en basket-ball.</span><span class="locale-text locale-en">Nurturing children's talents, especially in basketball.</span></p><small><span class="standing"><span class="locale-text locale-fr">Information permanente</span><span class="locale-text locale-en">Standing information</span></span></small><button class="an-open" type="button"><span class="locale-text locale-fr">Lire les détails</span><span class="locale-text locale-en">Read details</span><span aria-hidden="true">&#8594;</span></button></div>
+            </article>
+            <article class="an rv in" data-cat="news" data-date="" data-placeholder="true" hidden>
+              <div class="ad"><b aria-hidden="true">&#9733;</b><span>EACC</span></div>
+              <div class="an-content"><span class="chip"><span class="locale-text locale-fr">Actualités</span><span class="locale-text locale-en">News</span></span><span class="chip ph2"><span class="locale-text locale-fr">Exemple à remplacer</span><span class="locale-text locale-en">Placeholder – replace</span></span><h3><span class="locale-text locale-fr">[Titre de votre annonce]</span><span class="locale-text locale-en">[Your announcement title]</span></h3><p><span class="locale-text locale-fr">[Remplacez cet exemple : ajoutez la date, les détails et le public concerné.]</span><span class="locale-text locale-en">[Replace this example: add the date, details and who it concerns.]</span></p><small><span class="standing"><span class="locale-text locale-fr">Information permanente</span><span class="locale-text locale-en">Standing information</span></span></small><button class="an-open" type="button"><span class="locale-text locale-fr">Lire les détails</span><span class="locale-text locale-en">Read details</span><span aria-hidden="true">&#8594;</span></button></div>
+            </article>
+            <p class="ann-empty" hidden><span class="locale-text locale-fr">Aucune annonce trouvée. Essayez un autre filtre ou un autre mot-clé.</span><span class="locale-text locale-en">No announcements found. Try a different filter or keyword.</span></p>
+          </div>
         </div>
       </section>
+      <dialog class="announcement-dialog" id="announcementDialog" aria-labelledby="dialogTitle">
+        <div class="dialog-top"><span class="dialog-mark" aria-hidden="true">&#10022;</span><button class="dialog-close" type="button" aria-label="Close dialog" data-label-fr="Fermer" data-label-en="Close">&#215;</button></div>
+        <span class="chip" id="dialogCategory"></span>
+        <h2 id="dialogTitle"></h2>
+        <p id="dialogBody"></p>
+        <div class="dialog-actions"><a class="btn o" href="tel:+250788610220"><span class="locale-text locale-fr">Nous appeler</span><span class="locale-text locale-en">Call us</span></a><button class="btn dialog-dismiss" type="button"><span class="locale-text locale-fr">Fermer</span><span class="locale-text locale-en">Close</span></button></div>
+      </dialog>
       <section class="cta">
         <div class="wrap rv">
           <h2><span class="locale-text locale-fr">Inscrivez votre enfant</span><span class="locale-text locale-en">Enroll your child</span></h2>
@@ -90,23 +118,8 @@
         </div>
       </section>
     </main>
-    <footer class="f"><div class="wrap fg"><div>    <img class="footer-logo" src="logo.png" alt="" aria-hidden="true"><p><strong><span class="locale-text locale-fr">EACC – Centre d'excellence en développement de l'enfant</span><span class="locale-text locale-en">EACC-Center of Excellence in Child Development</span></strong></p><p class="quote"><span class="locale-text locale-fr">« Notre école de la petite enfance a pour base principale le français. L'anglais est introduit dès la deuxième maternelle comme cours. »</span><span class="locale-text locale-en">“Our early childhood school is primarily based on French. English is introduced as a subject starting from the second year of kindergarten.”</span></p></div><div><h2><span class="locale-text locale-fr">Navigation</span><span class="locale-text locale-en">Navigation</span></h2><a href="index.html"><span class="locale-text locale-fr">Accueil</span><span class="locale-text locale-en">Home</span></a><a href="about.html"><span class="locale-text locale-fr">À propos</span><span class="locale-text locale-en">About</span></a><a href="programs.html"><span class="locale-text locale-fr">Programmes</span><span class="locale-text locale-en">Programs</span></a><a href="announcements.html"><span class="locale-text locale-fr">Annonces</span><span class="locale-text locale-en">Announcements</span></a><a href="gallery.html"><span class="locale-text locale-fr">Galerie</span><span class="locale-text locale-en">Gallery</span></a><a href="contact.html"><span class="locale-text locale-fr">Contact</span><span class="locale-text locale-en">Contact</span></a><a href="https://www.eacc.ac.rw/eacc" target="_blank" rel="noopener">East African Christian College &#8599;</a></div><div><h2><span class="locale-text locale-fr">Contact</span><span class="locale-text locale-en">Contact</span></h2><span><span class="locale-text locale-fr">Masaka, Kicukiro, Rwanda</span><span class="locale-text locale-en">Masaka, Kicukiro, Rwanda</span></span><a href="tel:+250788610220">+250 788610220</a><a class="btn o" href="contact.html"><span class="locale-text locale-fr">Demande d'inscription</span><span class="locale-text locale-en">Enrollment inquiry</span></a></div></div><p class="copy">&#169; <span id="yr"></span> EACC &middot; <span class="locale-text locale-fr">Tous droits réservés.</span><span class="locale-text locale-en">All rights reserved.</span></p></footer>
+    <footer class="f"><div class="wrap fg"><div>    <img class="footer-logo" src="images/logo.png" alt="" aria-hidden="true"><p><strong><span class="locale-text locale-fr">EACC – Centre d'excellence en développement de l'enfant</span><span class="locale-text locale-en">EACC-Center of Excellence in Child Development</span></strong></p><p class="quote"><span class="locale-text locale-fr">« Notre école de la petite enfance utilise principalement le français en crèche et en maternelle. À partir de P1, l'anglais est la langue d'enseignement. »</span><span class="locale-text locale-en">“Our early childhood school primarily uses French in daycare and kindergarten. From P1 onward, English is the language of instruction.”</span></p></div><div><h2><span class="locale-text locale-fr">Navigation</span><span class="locale-text locale-en">Navigation</span></h2><a href="index.html"><span class="locale-text locale-fr">Accueil</span><span class="locale-text locale-en">Home</span></a><a href="about.html"><span class="locale-text locale-fr">À propos</span><span class="locale-text locale-en">About</span></a><a href="programs.html"><span class="locale-text locale-fr">Programmes</span><span class="locale-text locale-en">Programs</span></a><a href="announcements.html"><span class="locale-text locale-fr">Annonces</span><span class="locale-text locale-en">Announcements</span></a><a href="gallery.html"><span class="locale-text locale-fr">Galerie</span><span class="locale-text locale-en">Gallery</span></a><a href="contact.html"><span class="locale-text locale-fr">Contact</span><span class="locale-text locale-en">Contact</span></a><a href="https://www.eacc.ac.rw/eacc" target="_blank" rel="noopener">East African Christian College &#8599;</a></div><div><h2><span class="locale-text locale-fr">Contact</span><span class="locale-text locale-en">Contact</span></h2><span><span class="locale-text locale-fr">Masaka, Kicukiro, Rwanda</span><span class="locale-text locale-en">Masaka, Kicukiro, Rwanda</span></span><a href="tel:+250788610220">+250 788610220</a><a class="btn o" href="contact.html"><span class="locale-text locale-fr">Demande d'inscription</span><span class="locale-text locale-en">Enrollment inquiry</span></a></div></div><p class="copy">&#169; <span id="yr"></span> EACC &middot; <span class="locale-text locale-fr">Tous droits réservés.</span><span class="locale-text locale-en">All rights reserved.</span></p></footer>
     <div id="pg"></div><button id="top" aria-label="Top" hidden>&#8593;</button><div class="mbar"><a class="btn o" href="tel:+250788610220">&#128222; +250 788610220</a><a class="btn" href="contact.html"><span class="locale-text locale-fr">Demande d'inscription</span><span class="locale-text locale-en">Enrollment inquiry</span></a></div>
     <script src="app.js" defer></script>
-        <div lang="en"><h3>Daycare: welcoming children from 7 months</h3><p>The daycare welcomes children from 7 months and above. Call us on +250 788610220 for any enrollment inquiry.</p></div>
-      </article>
-      <article data-cat="camps" data-date="">
-        <div lang="fr"><h3>Colonies de vacances</h3><p>Organisées pendant les grandes vacances pour occuper les enfants de manière éducative et ludique, tout en développant leurs talents.</p></div>
-        <div lang="en"><h3>Holiday camps</h3><p>Organized during the long school breaks to keep children engaged in an educational and fun way, while developing their talents.</p></div>
-      </article>
-      <article data-cat="sport" data-date="">
-        <div lang="fr"><h3>Sport : le basket-ball à l'honneur</h3><p>Mise en valeur des talents des enfants, notamment en basket-ball.</p></div>
-        <div lang="en"><h3>Sports: basketball in the spotlight</h3><p>Nurturing children's talents, especially in basketball.</p></div>
-      </article>
-      <article data-cat="news" data-date="" class="placeholder">
-        <div lang="fr"><h3>[Titre de votre annonce]</h3><p>[Remplacez cet exemple : ajoutez la date, les détails et le public concerné.]</p></div>
-        <div lang="en"><h3>[Your announcement title]</h3><p>[Replace this example: add the date, details and who it concerns.]</p></div>
-      </article>
-    </div>
   </body>
 </html>
