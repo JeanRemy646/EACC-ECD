@@ -978,6 +978,22 @@ footer.f {
   color: #e8cfdc;
   padding: 72px 0 0;
 }
+.contact-page {
+  display: flex;
+  flex-direction: column;
+}
+.contact-page > .phead {
+  order: 0;
+}
+.contact-page > .team-section {
+  order: 1;
+}
+.contact-page > .contact-section {
+  order: 2;
+}
+.contact-page > .faq-section {
+  order: 3;
+}
 footer.f .fg {
   display: grid;
   grid-template-columns: 1.4fr 1fr 1fr;
