@@ -11,10 +11,12 @@
     nav = $("#nav")[0];
   const closeMenu = () => {
     nav.classList.remove("open");
+    document.body.classList.remove("menu-open");
     menu.setAttribute("aria-expanded", "false");
   };
   menu.onclick = () => {
     const o = nav.classList.toggle("open");
+    document.body.classList.toggle("menu-open", o);
     menu.setAttribute("aria-expanded", o);
   };
   function validate(f, show = true) {
