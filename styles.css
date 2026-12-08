@@ -207,6 +207,9 @@ nav a.on {
   background: var(--gold2);
   color: #4a0d38;
 }
+nav.mobile-links {
+  display: none;
+}
 #theme {
   width: 40px;
   height: 40px;
@@ -1105,6 +1108,9 @@ footer.f .copy a {
   }
 }
 @media (max-width: 1020px) {
+  .nav .wrap {
+    flex-wrap: wrap;
+  }
   .split,
   .cgrid,
   [role="tabpanel"],
@@ -1125,10 +1131,11 @@ footer.f .copy a {
   }
   nav {
     display: none;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    right: 0;
+    position: static;
+    flex: 0 0 100%;
+    width: 100%;
+    min-width: 0;
+    margin-left: 0;
     background: var(--bg);
     flex-direction: column;
     padding: 14px;
@@ -1150,6 +1157,41 @@ footer.f .copy a {
   .gl div {
     border-left: 0;
     border-top: 1px solid var(--line);
+  }
+}
+@media (max-width: 1020px) {
+  nav.mobile-links {
+    display: flex;
+    position: static;
+    margin: 0;
+    left: auto;
+    right: auto;
+    gap: 4px;
+    overflow-x: auto;
+    padding: 8px 12px;
+    background: var(--hdr);
+    border-bottom: 1px solid var(--line);
+    box-shadow: none;
+    flex-direction: row;
+    align-items: center;
+    scrollbar-width: none;
+  }
+  nav.mobile-links::-webkit-scrollbar {
+    display: none;
+  }
+  nav.mobile-links a.l {
+    flex: 0 0 auto;
+    padding: 8px 12px;
+    border-radius: 999px;
+    text-decoration: none;
+    color: var(--ink);
+    font-weight: 600;
+    font-size: 0.84rem;
+    white-space: nowrap;
+  }
+  nav.mobile-links a.l.on {
+    background: var(--gold2);
+    color: #4a0d38;
   }
 }
 @media (max-width: 700px) {
