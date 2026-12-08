@@ -1160,7 +1160,7 @@ footer.f .copy a {
   }
 }
 @media (max-width: 1020px) {
-  nav.mobile-links {
+  body.menu-open nav.mobile-links {
     display: flex;
     position: static;
     margin: 0;
