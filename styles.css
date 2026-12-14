@@ -910,6 +910,9 @@ textarea:focus {
 .gal figure {
   cursor: zoom-in;
 }
+.gal figure.ph img {
+  aspect-ratio: 1 / 1.1;
+}
 dialog#lb {
   border: 0;
   border-radius: var(--r);
@@ -1160,7 +1163,7 @@ footer.f .copy a {
   }
 }
 @media (max-width: 1020px) {
-  body.menu-open nav.mobile-links {
+  nav.mobile-links {
     display: flex;
     position: static;
     margin: 0;
